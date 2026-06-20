@@ -1,5 +1,5 @@
 
-# 🚀 QuizMaster: Your Ultimate Online Quiz Platform! 🎉
+#  QuizMaster: Your Ultimate Online Quiz Platform!
 
 ## Overview
 QuizMaster is an interactive online quiz application developed using the **MERN stack** (MongoDB, ExpressJS, ReactJS, NodeJS). This application provides a seamless experience for users to create, participate in, and manage quizzes.
